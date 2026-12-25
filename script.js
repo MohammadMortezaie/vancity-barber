@@ -28,15 +28,6 @@ const siteConfig = {
       image: "assets/damian.jpg",
       imageAlt: "Damian from Vancity Barbershop",
       bookingUrl: "https://calendar.app.google/WbitP88bB7vKEigu5"
-    },
-    {
-      name: "Jinus",
-      role: "PMU Artist",
-      services:
-        "Microblading, combo brows, powder Ambre brows, and lip blush pigmentation.",
-      image: "assets/Jinus.jpeg",
-      imageAlt: "Jinus, PMU Artist at Vancity Barbershop",
-      bookingUrl: "https://calendar.app.google/4Xgq4h8KEA4j81CD9"
     }
   ],
   hairstyles: [
