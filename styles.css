@@ -352,6 +352,11 @@ section[id] {
   object-position: center center;
 }
 
+.booking-card-image img[src="assets/Zain.jpeg"] {
+  object-position: center 87%;
+  transform: translateX(-7%) scale(1.34);
+}
+
 .booking-card-content {
   min-width: 0;
 }
