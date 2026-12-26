@@ -1,3 +1,15 @@
+<IfModule mod_headers.c>
+    # The booking list and links are part of script.js.
+    <FilesMatch "\.(html|css|js)$">
+        Header set Cache-Control "no-store, no-cache, max-age=0, must-revalidate"
+    </FilesMatch>
+
+    # Check for updated photos without downloading unchanged images again.
+    <FilesMatch "\.(jpe?g|png|svg)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
+
 RewriteEngine On
 
 # Remove www first so http://www.example.com goes straight to https://example.com.
