@@ -35,6 +35,13 @@ const siteConfig = {
       image: "assets/Zain.jpeg",
       imageAlt: "Zayn from Vancity Barbershop",
       bookingUrl: "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ugtYzEPBcAOSkvw6dFvAuEPCpfIhjXXbI8bll7GTEcEUbYY_iFU6J8SgegDkOtFDleecY4v7F?utm_source=chatgpt.com"
+    },
+    {
+      name: "Barber in Training Nian",
+      role: "Barber",
+      image: "assets/nina.jpeg",
+      imageAlt: "Nian, barber in training at Vancity Barbershop",
+      bookingUrl: "https://calendar.app.google/1vUYt58r68NryJFw8"
     }
   ],
   hairstyles: [
